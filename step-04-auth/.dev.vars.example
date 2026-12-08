@@ -1,0 +1,4 @@
+# Local development secrets for Wrangler (.dev.vars is gitignored).
+# Generate a 32+ char random secret, e.g. with:
+#   node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
+BETTER_AUTH_SECRET=replace-with-random-32-plus-char-secret
