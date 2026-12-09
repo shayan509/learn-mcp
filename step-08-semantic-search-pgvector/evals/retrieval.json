@@ -1,0 +1,14 @@
+[
+  { "orgId": "demo-org", "question": "What discount can a new customer get?", "expected": { "documentId": "sales-policy-2026", "lineNumber": 1 } },
+  { "orgId": "demo-org", "question": "When is freight delivery free for bulk orders?", "expected": { "documentId": "sales-policy-2026", "lineNumber": 2 } },
+  { "orgId": "demo-org", "question": "Can we return opened food or perishable items?", "expected": { "documentId": "sales-policy-2026", "lineNumber": 3 } },
+  { "orgId": "demo-org", "question": "How many days to return unopened dry goods?", "expected": { "documentId": "sales-policy-2026", "lineNumber": 4 } },
+  { "orgId": "demo-org", "question": "What is required for Net-30 credit terms?", "expected": { "documentId": "sales-policy-2026", "lineNumber": 5 } },
+  { "orgId": "demo-org", "question": "What is our CEO's favorite cricket team?", "expected": "abstain" },
+  { "orgId": "company-b", "question": "What is the maximum discount for new customers?", "expected": { "documentId": "sales-policy-2026", "lineNumber": 1 } },
+  { "orgId": "company-b", "question": "How many units are needed for free delivery?", "expected": { "documentId": "sales-policy-2026", "lineNumber": 2 } },
+  { "orgId": "company-b", "question": "Do returns need an RMA number?", "expected": { "documentId": "sales-policy-2026", "lineNumber": 3 } },
+  { "orgId": "company-b", "question": "Are perishable goods final sale?", "expected": { "documentId": "sales-policy-2026", "lineNumber": 4 } },
+  { "orgId": "company-b", "question": "What credit terms apply to corporate accounts?", "expected": { "documentId": "sales-policy-2026", "lineNumber": 5 } },
+  { "orgId": "company-b", "question": "Where is the nearest lunar launchpad?", "expected": "abstain" }
+]
