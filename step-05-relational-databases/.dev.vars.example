@@ -1,0 +1,7 @@
+# Local development secrets for Wrangler (.dev.vars is gitignored).
+# Generate BETTER_AUTH_SECRET with:
+#   node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
+BETTER_AUTH_SECRET=replace-with-random-32-plus-char-secret
+
+# Neon Postgres connection string for business sales data (step-05 branch).
+DATABASE_URL=postgresql://user:password@ep-example.region.aws.neon.tech/neondb?sslmode=require
