@@ -1,0 +1,8 @@
+# Local development secrets for Wrangler (.dev.vars is gitignored).
+BETTER_AUTH_SECRET=replace-with-random-32-plus-char-secret
+
+# Owner connection string for running migrations (db:migrate).
+DATABASE_URL=postgresql://owner:password@ep-example.region.aws.neon.tech/neondb?sslmode=require
+
+# Local Hyperdrive connection string (dev branch using least-privilege mcp_connector role).
+CLOUDFLARE_HYPERDRIVE_LOCAL_CONNECTION_STRING_HYPERDRIVE=postgresql://mcp_connector:password@ep-dev.region.aws.neon.tech/neondb?sslmode=require
