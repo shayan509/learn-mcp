@@ -1,0 +1,22 @@
+[
+  { "id": 1, "prompt": "How did we do last quarter?", "expectedTool": "get_sales_dashboard", "expectedIntent": "overview", "expectedWidget": "sales-dashboard" },
+  { "id": 2, "prompt": "Show me our monthly revenue trend", "expectedTool": "get_sales_dashboard", "expectedIntent": "revenue_trend", "expectedWidget": "sales-dashboard" },
+  { "id": 3, "prompt": "Show my pending draft order and recent orders", "expectedTool": "get_sales_dashboard", "expectedIntent": "orders_and_drafts", "expectedWidget": "sales-dashboard" },
+  { "id": 4, "prompt": "Show recent bulk imports and sales reports", "expectedTool": "get_sales_dashboard", "expectedIntent": "imports_and_reports", "expectedWidget": "sales-dashboard" },
+  { "id": 5, "prompt": "Give me an executive sales overview", "expectedTool": "get_sales_dashboard", "expectedIntent": "overview", "expectedWidget": "sales-dashboard" },
+  { "id": 6, "prompt": "List our recent orders", "expectedTool": "list_orders", "expectedWidget": "orders-table" },
+  { "id": 7, "prompt": "Compare product revenue", "expectedTool": "get_sales_summary", "expectedWidget": "sales-chart" },
+  { "id": 8, "prompt": "Open the order entry form", "expectedTool": "create_order", "expectedWidget": "order-form" },
+  { "id": 9, "prompt": "Start a 2026 sales report task", "expectedTool": "generate_sales_report", "expectedWidget": "task-status" },
+  { "id": 10, "prompt": "What discount can a new customer get?", "expectedTool": "search_policies", "expectedWidget": null },
+  { "id": 11, "prompt": "Show me top customers by revenue", "expectedTool": "get_sales_summary", "expectedWidget": "sales-chart" },
+  { "id": 12, "prompt": "Add 2 units of prod-rice for cust-kf to my draft", "expectedTool": "add_to_draft", "expectedWidget": null },
+  { "id": 13, "prompt": "Submit my draft order", "expectedTool": "submit_draft", "expectedWidget": null },
+  { "id": 14, "prompt": "Prepare a monthly sales review", "expectedTool": "get_sales_dashboard", "expectedIntent": "overview", "expectedWidget": "sales-dashboard" },
+  { "id": 15, "prompt": "Check our company currency and threshold", "expectedTool": "get_settings", "expectedWidget": null },
+  { "id": 16, "prompt": "List recent domain events", "expectedTool": "list_recent_events", "expectedWidget": null },
+  { "id": 17, "prompt": "Show me the status of import IMP-12345678", "expectedTool": "get_import_status", "expectedWidget": null },
+  { "id": 18, "prompt": "Show me the status of report RPT-12345678", "expectedTool": "get_report_status", "expectedWidget": null },
+  { "id": 19, "prompt": "Cancel order ORD-1001", "expectedTool": "cancel_order", "expectedWidget": null },
+  { "id": 20, "prompt": "Who is in our organization?", "expectedTool": "list_members", "expectedWidget": null }
+]
