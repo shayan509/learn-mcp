@@ -1,0 +1,84 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "learn-mcp-step-21",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-30",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1
+  },
+  "ai": {
+    "binding": "AI"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "SETTINGS",
+      "id": "8e958a8d0f574547a995aa0b22095d9d"
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "learn-mcp-step-13-auth",
+      "database_id": "f0e5854e-efc5-411d-a410-fecc3a081dd5",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "hyperdrive": [
+    {
+      "binding": "HYPERDRIVE_SHARED",
+      "id": "c1106363a2d247009c177ebff6585c7e"
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "USER_STATE",
+        "class_name": "UserState"
+      },
+      {
+        "name": "COMPANY_BILLING",
+        "class_name": "CompanyBilling"
+      },
+      {
+        "name": "PO_DRAFT",
+        "class_name": "PoDraftDO"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["UserState"]
+    },
+    {
+      "tag": "v2",
+      "new_sqlite_classes": ["CompanyBilling"]
+    },
+    {
+      "tag": "v3",
+      "new_sqlite_classes": ["PoDraftDO"]
+    }
+  ],
+  "queues": {
+    "producers": [
+      {
+        "queue": "learn-mcp-step-20-order-imports",
+        "binding": "ORDER_IMPORTS_QUEUE"
+      },
+      {
+        "queue": "learn-mcp-step-20-events",
+        "binding": "EVENTS_QUEUE"
+      }
+    ]
+  },
+  "workflows": [
+    {
+      "name": "learn-mcp-step-21-sales-report",
+      "binding": "SALES_REPORT_WORKFLOW",
+      "class_name": "GenerateSalesReportWorkflow"
+    }
+  ]
+}
